@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>L Preetham | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#e5e7eb;
+    animation:fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+header{
+    background:#020617;
+    padding:30px;
+    text-align:center;
+    border-bottom:4px solid orange;
+}
+
+header h1{
+    color:#38bdf8;
+    font-size:38px;
+}
+
+.hero{
+    margin-top:25px;
+}
+
+.hero img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid orange;
+    animation:zoomIn 1.5s ease;
+}
+
+@keyframes zoomIn{
+    from{transform:scale(0.5); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    padding:10px 20px;
+    margin:5px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    color:black;
+    transition:0.3s;
+}
+
+.red{background:#ef4444;}
+.yellow{background:#facc15;}
+
+nav a:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 15px white;
+}
+
+section{
+    padding:50px 10%;
+    animation:slideUp 1.2s ease;
+}
+
+@keyframes slideUp{
+    from{transform:translateY(50px); opacity:0;}
+    to{transform:translateY(0); opacity:1;}
+}
+
+h2{
+    color:#38bdf8;
+    border-left:5px solid orange;
+    padding-left:10px;
+    margin-bottom:15px;
+}
+
+.card{
+    background:#020617;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.skills span{
+    display:inline-block;
+    background:#1e293b;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+}
+
+footer{
+    background:#020617;
+    text-align:center;
+    padding:20px;
+    border-top:4px solid orange;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>L Preetham</h1>
+    <p>BCA Student | Aspiring Web Developer</p>
+    <p>📞 9902339772 | 📧 25bcab35@kristujayantigmail.com</p>
+
+    <div class="hero">
+        <img src="vijay.jpg" alt="Profile">
+    </div>
+
+    <nav>
+        <a href="#about" class="red">About</a>
+        <a href="#skills" class="yellow">Skills</a>
+        <a href="#projects" class="red">Projects</a>
+        <a href="#education" class="yellow">Education</a>
+        <a href="#contact" class="red">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+I am a first-year BCA student passionate about web development and software technologies.
+I enjoy learning new programming languages and building websites.
+My goal is to become a full-stack developer.
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="card skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>MongoDB</span>
+<span>Node.js</span>
+<span>C</span>
+<span>C++</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="card">Student Portfolio Website</div>
+<div class="card">Simple Calculator</div>
+<div class="card">To-Do List App</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+BCA 'B' – 1st Year<br>
+Kristu Jayanti College
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+Phone: 9902339772<br>
+Email: 25bcab35@kristujayantigmail.com
+</div>
+</section>
+
+<footer>
+© 2026 L Preetham
+</footer>
+
+</body>
+</html>
